@@ -75,6 +75,17 @@ When the qualifying races are finished, use **Qualifying Series Completed** (Cla
 
 The page shows the normalised table next to each team's total for all races, so you can check before you confirm. It will not complete while a race is only partly scored. If two teams are level across the last finalist place, or for the lead, you must put them in order yourself before it will complete. You can **reopen** the series as long as no final race has been scored.
 
+## Completing the qualifying series
+
+On the class's **Finals** page press **Qualifying Series Completed** when qualifying is over: it need not be after every scheduled race (for example, a series cut short at 17 of 24 races). The page shows the standings first.
+
+If all teams have sailed the same number of races you simply confirm. If they have not, the page shows how many teams sailed how many races, and for every team its result under two options, with its rank, its total and which teams would be finalists under each:
+
+- **A. First races:** every team counts only its first *N* races, *N* being the fewest any team has sailed.
+- **B. Average points:** every race counts; a team with fewer races than the most-raced team is scored at its average points per race times that number of races.
+
+The page says if the options give different finalists. Choose one, tick the confirmation box and press the button. If two teams are tied for a finalist place or for the lead, you give each a different position (the page shows this for each option). Completing fixes the finalists: the top teams (4 by default, set on the class) go through and the leader starts with the head start. Qualifying races that were not sailed are hidden from the Scorer, the Display and the Board. You can reopen the series until a final race has been scored; then the hidden races come back.
+
 ## Finals
 
 After the series is completed, upload the finals pairing list (final races F1, F2 ...): every finalist must be in every final race. The finals end as soon as one team has won the required number of final races (the leader's head start counts as a win). Finalists are ranked by the **sum of their points in the final races**, with no drops and no tie-breaks; the winner is first. No further final races can be scored once there is a winner.

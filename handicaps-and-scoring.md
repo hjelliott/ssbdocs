@@ -129,9 +129,14 @@ Sailing Champions League (SCL) is a team event sailed in a small fleet of identi
 
 **Qualifying series.** Only complete races count. Partial and abandoned races never do. A race that is abandoned can be sailed again as a *re-sail* (for example race 12R), which counts in its place.
 
-**Teams on different numbers of races.** While the qualifying series is running, every race a team has sailed counts and nothing is dropped, so a team that has sailed more races will have more points. When an administrator marks the qualifying series as completed, the table is normalised: each team counts only as many races as the team with the fewest (among teams that have sailed at least one), and a team's later extra races are left out and shown in brackets. When every team has sailed the same number of races, nothing is left out.
+**Teams on different numbers of races.** While the qualifying series is running, every race a team has sailed counts and nothing is dropped, so a team that has sailed more races will have more points. When an administrator marks the qualifying series as completed and the teams have not all sailed the same number of races, the administrator chooses how the teams that sailed fewer races are scored, after seeing what each choice gives:
 
-**Tied totals.** Lowest total wins. Ties are broken as in RRS A8, using only the races that count:
+- **First races.** Each team counts only as many races as the team with the fewest (among teams that have sailed at least one); a team's later extra races are left out and shown faded.
+- **Average points.** Every race counts. A team that sailed fewer races than the team with the most is scored at its average points per race multiplied by the number of races of that team, so all teams are compared over the same number of races. Teams are ranked on the exact average.
+
+When every team has sailed the same number of races there is nothing to choose. Qualifying races that were never sailed are hidden once the series is completed. If the series is reopened they come back.
+
+**Tied totals.** Lowest total wins. Ties are broken as in RRS A8, using the races that count (every race sailed, for the average method):
 1. Compare the teams' scores in order, from best to worst. The lower score at the first difference wins.
 2. If still tied, compare the scores in the last race, then the race before it, and so on.
 
