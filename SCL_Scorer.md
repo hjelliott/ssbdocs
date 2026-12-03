@@ -34,6 +34,8 @@ Either type your **username (or email) and password**, or use **Open Scorer** in
 
 Tap a race number to make it the current race. When you open the app the current race is the first one that is not complete.
 
+**Semi-final and final races.** In a class with a semi-final, the semi-final races (S1, S2 ...) and then the final races (F1, F2 ...) follow the qualifying races in the table, and a heavy line marks where each stage starts. The current race shows which stage it is. These races often have **fewer boats**: in the semi-final, once a team has won the number of races it needs it has qualified and leaves, so its boat is empty and its key is dimmed, and the race has five boats, then four; the final has four boats. Score them exactly as any race. After you save a race the app reads the results again straight away, so the next race always shows the right boats. When the semi-final or the final is decided, or an administrator has completed it, its remaining races disappear and cannot be scored.
+
 ## Scoring a race
 
 1. Tap the boats **in the order they finish**. Each boat you tap is added to the race and its key is dimmed with a tick, so it cannot be tapped twice. Keys for boats that are not racing in this race are disabled.

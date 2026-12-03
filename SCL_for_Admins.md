@@ -17,7 +17,7 @@ This page is for the people who set up and run a Sailing Champions League (SCL) 
 
 Teams of sailors race in short races in identical boats. A **pairing list** says which team sails which boat in each race. The race officials record only the **order** in which the boats finish, plus a code (DNF, DNS, DSQ, OCS, RET or DNC) for any boat that did not finish. The system works out places, points and standings.
 
-An event has a **qualifying series** and, if the class uses them, a **final series**. Everything is managed from the SCL screens of the workbench.
+An event has a **qualifying series** and, if the class uses them, a **final series**. A class can also use the **semi-final format**, with a semi-final between the two (see [The semi-final format](#the-semi-final-format)). Everything is managed from the SCL screens of the workbench.
 
 ## Who can do what
 
@@ -33,7 +33,7 @@ A person needs two things: to be in the right **group**, and to be **given acces
 
 1. **Create the event.** In the workbench choose *Create Event*, set the event type to **SCL**, and save. Open the event: you land on the SCL **Dashboard**.
 2. **Boats.** Enter the boats supplied for the event: number (1 to 8, also the sail number), a colour name, the colour itself and an optional sponsor. These colours appear on the Scorer, the Display and the Board. A class that races six boats needs boats 1 to 6; a class that races eight needs 1 to 8.
-3. **Classes.** Create a class (for example *Open*). Choose six or eight boats per race, whether the class has finals, how many finalists (4 is usual), how many wins are needed (2), the leader's head start (1) and whether the class appears on the public Board. You can add a **view** for a division (Women, Youth, Masters or Mixed): it ranks only the teams marked with that division in the team register.
+3. **Classes.** Create a class (for example *Open*). Choose six or eight boats per race, whether the class has finals, the **series format** (standard, or semi-final), how many wins are needed (2) and whether the class appears on the public Board. In the standard format you also choose how many finalists (4 is usual) and the leader's head start (1). In the semi-final format you choose how many teams go straight to the final (2), how many sail the semi-final (6) and how many of those go through (2); there is no head start. The format and these numbers are fixed once the qualifying series is completed. You can add a **view** for a division (Women, Youth, Masters or Mixed): it ranks only the teams marked with that division in the team register.
 4. **Teams.** The **Team register** holds every team and is reused from event to event: a short code (such as RSYS), name, club, divisions, contact details and a logo. You can import and export teams as CSV. Add teams to a class from the class's **Teams** page. Each team can have a **roster** (first name, family name and role) for the event: the Board shows these names to the public; contact details are never shown.
 5. **Pairings.** On the class's **Pairings** page upload the pairing list (below).
 
@@ -116,7 +116,9 @@ When the qualifying races are finished, use **Qualifying Series Completed** (Cla
 1. **Normalises** the table: each team counts only as many races as the team that sailed the fewest, and later races are shown in brackets.
 2. Fixes the **ranking**: the top teams become the finalists and the leader starts the finals with the head start.
 
-The page shows the normalised table next to each team's total for all races, so you can check before you confirm. It will not complete while a race is only partly scored. If two teams are level across the last finalist place, or for the lead, you must put them in order yourself before it will complete. You can **reopen** the series as long as no final race has been scored.
+The page shows the normalised table next to each team's total for all races, so you can check before you confirm. It will not complete while a race is only partly scored. If two teams are level across the last finalist place, or for the lead, you must put them in order yourself before it will complete (in the semi-final format, see below). You can **reopen** the series as long as no final race (or, in the semi-final format, no semi-final race) has been scored.
+
+**Completing locks the qualifying races.** Once the series is completed, no qualifying race can be changed (results, redress or penalties, abandoning, clearing, re-pairing) until you reopen it. To correct a mistake, reopen the series, make the correction and complete it again.
 
 ## Completing the qualifying series
 
@@ -132,6 +134,25 @@ The page says if the options give different finalists. Choose one, tick the conf
 ## Finals
 
 After the series is completed, upload the finals pairing list (final races F1, F2 ...): every finalist must be in every final race. The finals end as soon as one team has won the required number of final races (the leader's head start counts as a win). Finalists are ranked by the **sum of their points in the final races**, with no drops and no tie-breaks; the winner is first. No further final races can be scored once there is a winner.
+
+## The semi-final format
+
+In a class that uses the semi-final format the series has three stages: qualifying, a semi-final and the final. With 12 teams on 6 boats the usual settings are: the top 2 teams go straight to the final, the next 6 sail the semi-final, and 2 of them go through. Everything below happens on the class's **Finals** page and **Pairings** page.
+
+1. **Complete the qualifying series** as above. Because the qualifying position decides the boats and breaks ties later, **every tie in places 1 to 8 must be put in order by you** (the page shows each tie and lets you give each team a different position). Ties from 9th place down do not matter. The page shows where each team goes: *Final*, *Semi-final* or neither.
+2. **Upload the semi-final pairing list** (races S1, S2 ...; every semi-finalist in every race). On the Pairings page, **Suggest a pairing list** gives you a CSV to start from: semi-finalists who were afloat in the last qualifying race keep their boat, and the others take the remaining boats. Whether there are boat changes is your decision; edit the list as you need. Twelve rows are enough unless races are abandoned.
+3. **During the semi-final** the Scorer scores S1, S2 ... as usual. The first team to win the required number of races (two) **qualifies and leaves**: its boat is empty in the later races, and the Scorer, Display and Board show five boats, then four. The semi-final is decided when two teams have qualified. Further semi-final races cannot be scored.
+4. **Semi-final Completed.** When the semi-final is decided (or when you want to stop it early, for example because of the weather), press **Semi-final Completed** on the Finals page. The page first shows what completing it now would give: who goes to the final and the order of the others. If the semi-final is not decided, completing it closes it early: the places still open go to the semi-finalists with the most wins, then the fewest points, then the better qualifying position. Completing locks the semi-final.
+5. **Upload the final pairing list** (F1, F2 ...; the four finalists in every race). **Suggest a pairing list** keeps the teams that came through on their boats and puts the direct finalists on boats left by the teams that did not go through. Five rows are enough unless races are abandoned.
+6. **The final.** The first team to win the required number of races wins the event. Nobody has a head start. The others are placed by their points up to the deciding race, and ties are broken by qualifying position.
+7. **Final Completed.** Press it when the final is decided (or to stop it early: the winner is then the finalist with the most wins, then the fewest points, then the better qualifying position). The page shows the ranking first.
+8. **Overall ranking.** The Finals page, the standings page and the PDF show the overall ranking: 1st the winner of the final; the other finalists; then the semi-finalists who did not go through; then everyone else in qualifying order.
+
+**Changing your mind.** Each completed stage is locked. **Uncomplete the final** to change it. **Uncomplete the semi-final** is possible until a final race has been scored (the final's pairing list is deleted, because it depended on the result). **Reopen the qualifying series** is possible until a semi-final race has been scored (the semi-final and final pairing lists are deleted).
+
+**Redress.** In the semi-final and the final a redress can award points but cannot count as a win: a win is first place on the water.
+
+**The Results website.** The semi-final format has its own results template. Ask the person who looks after the event settings to set the event's **Template** to `scl2026semi` in *Event details* (the Dashboard reminds you if it is not). The event's results page then shows the stage each class is in, the podium once the final is decided, and links to the Board's *Semi-final*, *Final* and *Overall* pages.
 
 ## Display and Board
 
