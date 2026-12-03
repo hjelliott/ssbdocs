@@ -37,6 +37,49 @@ A person needs two things: to be in the right **group**, and to be **given acces
 4. **Teams.** The **Team register** holds every team and is reused from event to event: a short code (such as RSYS), name, club, divisions, contact details and a logo. You can import and export teams as CSV. Add teams to a class from the class's **Teams** page. Each team can have a **roster** (first name, family name and role) for the event: the Board shows these names to the public; contact details are never shown.
 5. **Pairings.** On the class's **Pairings** page upload the pairing list (below).
 
+How the register and a class's teams fit together is explained in [Teams: the register and the class](#teams-the-register-and-the-class).
+
+## Teams: the register and the class
+
+Teams live in two places, and it helps to keep them apart.
+
+| | **Team register** | **A class's Teams page** |
+|---|---|---|
+| Where | The *Team register* tab at the top of the SCL screens | *Classes*, then the class, then *Teams* |
+| What it lists | **Every team ever registered, for all events**. It is one shared list. | **Only the teams entered in that class**, that is, the teams in your event |
+| What it is for | Looking after the teams themselves: new team, edit, logo, CSV import and export, deactivate | Choosing which teams race in this class, and their rosters |
+
+The register is a pool you draw from. It does not change from event to event, so when you open the *Team register* you will see teams from earlier events as well as new ones. A team is only in your event once you add it to a class.
+
+### Getting the teams into an event
+
+1. **Put the teams in the register.** Either **import a CSV** on the *Team register* tab or press **New team** to add one. Teams that are already in the register from an earlier event do not need doing again.
+2. **Add them to the class.** Open the class's **Teams** page. Under *Add teams from the register*, choose the teams (hold Ctrl, or Cmd on a Mac, to choose several) and press **Add to class**. Only teams that are not yet in the class are offered.
+3. **Roster.** For each team press **Roster** to enter its sailors for this event.
+
+A CSV import only adds or updates teams **in the register**. It does not enter them in the class: do step 2 afterwards. The CSV columns are `ShortCode,Name,Club,Divisions,ContactName,ContactEmail,ContactMobile`, with several divisions separated by a semicolon (`Women;Youth`). A short code that already exists is updated, a new one is created, and logos are never touched. If any row is wrong nothing is imported, and the page lists the problems.
+
+To take a team out of a class use **Remove** on the class's Teams page. A team that is paired in a race cannot be removed.
+
+### Changing a team
+
+A team is one record shared by every event it has been in. If you edit its **name, short code or club** in the register, the change shows in **all** the events and classes the team is entered in, past ones included, and on their Boards and Displays. Edit the register for a real correction (a mistyped name, a club that has renamed itself). Do not reuse one team's record for a different team: add a new team instead.
+
+### Deactivate and Reactivate
+
+**Deactivate** (on the *Team register* tab) retires a team from the register, for example a club that has left the league.
+
+- The team turns grey and its status reads *inactive*.
+- It no longer appears in the list of teams you can add to a class, and cannot be added.
+- Teams **already in a class are not affected**: their pairings, results and rosters stay exactly as they are.
+- Nothing is deleted. **Reactivate** brings the team back at any time.
+
+Deactivate does **not** take a team out of your event. For that, use **Remove** on the class's Teams page.
+
+### Views such as Women
+
+A **view** has no teams of its own. It shows the teams of its main class that are marked with the view's division (the *Divisions* column in the register), so enter the teams in the main class and give them the division.
+
 ## The pairing list
 
 A CSV file with a header and one row per race, a team code in each boat column and a blank for an unused boat:
