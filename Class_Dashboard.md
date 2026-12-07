@@ -20,7 +20,7 @@ These functions are not class specific but event wide function. Only those funct
 
 ### Create Class
 
-Adds a new class to the event and to the Class Control Panel. See [Create Class](create-class.html "Create Class") For more details.
+Adds a new class to the event and to the Class Control Panel. See [Create New Class](Create_New_Class.html "Create New Class") For more details.
 
 ### Entry List
 
@@ -103,7 +103,7 @@ Each Class Name is a hyperlink to the results as displayed on the internet. Clic
 The icons to the left of the class name have the following functions:
 
   - ![Tick.png](images/Tick.png) - Class Status. This has the status function as for Events and races. If the status is not ![Tick.png](images/Tick.png) the results for this class will not be displayed.
-  - ![Pencil.png](images/Pencil.png) - Edit Class Properties. See [Create Class](create-class.html "Create Class") for more details on the class properties. Note that the number of drops and protest time limits are contained in the Class Properties.
+  - ![Pencil.png](images/Pencil.png) - Edit Class Properties. See [Create New Class](Create_New_Class.html "Create New Class") for more details on the class properties. Note that the number of drops and protest time limits are contained in the Class Properties.
   - ![Cross.png](images/Cross.png) - Delete a class and all the entries and results for this class. Be very sure you know what you are doing. This process is not reversible.
   - ![Print.png](images/print.png) - Print a PDF version of the Class Series results.
 
@@ -113,7 +113,7 @@ The icons to the left of the class name have the following functions:
   - Entries - Ths is the current number of entries for this class. Note that it is hyperlinked. Clicking the entries value will take to you the editable entry list for this class.
   - Results type -This is either "Time" or "Place". Time results are used where the finish time is used for handicapping. Place is used where it is only required to record the order in which the boats finished (in most one design classes for example).
   - Max races - The maximum number of races to be sailed by this class.
-  - Min races - The minimum number of races to be sailed by this class before any drops are allowed.
+  - Min races - The minimum number of races for a valid series. This is for information only and does not change the scoring. The number of drops is set by the Discards on the class properties.
 
 ## Class Reports
 
