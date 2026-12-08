@@ -133,8 +133,16 @@ Following a protest a boat which may have been scored as finished may need to be
 It is vital to read the Jury decision carefully and consult with the Jury Secretary if there is any doubt.
 
 **Scoring a Boat DSQ**
-**Scoring a Boat with a specific place or points**
-**Awarding a Boat Redress**
+
+Click the pencil beside the boat on the Race page, change **Fin Code** to DSQ (or OCS, BFD and so on) and click Save. The boat scores the points for that code and every boat that finished behind it moves up one place.
+
+**Scoring a Boat with a specific place or points, or awarding redress**
+
+The steps are the same for a penalty (PEN), redress (RDG) or points awarded by the race committee:
+
+Click the pencil beside the boat, change **Fin Code** to PEN (penalty) or RDG (redress), type the points the jury awarded in **Pen Points**, and click Save. Leave **Other boats unchanged** ticked: it is ticked for you whenever you start a new adjustment. The boat is then listed as PEN or RDG, in points order, beside the boats with the same points, and no other boat's place or points change. To undo it, set Fin Code back to FIN and clear Pen Points.
+
+Untick the box only to score an adjustment the old way, where the other boats are re-ranked around it. Results entered before this option was added are shown unticked and keep scoring the old way.
 
 ### Finish Times and Places Bulk Entry Using Finish Sheet
 

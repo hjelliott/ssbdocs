@@ -179,6 +179,7 @@ Data returned
 | CorrectedTime | Corrected time = Elapsed Time * TCF in seconds. Null for "place only" classes. | 10561 |
 | PenaltyPlace | Place awarded by Jury. Finish Code should be = PEN or RDG | 0 |
 | PenaltyPoints | Points awarded by Jury. Finish Code should be = PEN or RDG | 0 |
+| PenaltyNoShift | 1 if the jury's award leaves every other boat's place and points unchanged. `Place` is then the finish code (PEN, RDG...) and `Points` the awarded points. 0 for results scored the older way | 1 |
 | Status | Publication status of this race result. 0=Pending, 1=Published | 1 |
 | ClassId | Internal Id of class (numeric) | 465 |
 | ClassEntryId | Internal id of this boats entry record in this class. | 5285 |
@@ -190,4 +191,4 @@ Data returned
 | Country | Country of this boat. Three character string as per RRS Appendix G | CHN |
 | tcf | If the class is a "time" results type, then this contains the time correction factor (float) | 1.141 |
 | Points | Points scored in this race | 1 |
-| Place | Place awarded in this race. May be numeric (1,2,3...) or 3 character code as per RRS Appendix A | 1 |
+| Place | Place awarded in this race. May be numeric (1,2,3...) or 3 character code as per RRS Appendix A (including PEN or RDG when PenaltyNoShift is 1) | 1 |

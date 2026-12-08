@@ -103,7 +103,10 @@ For every system, a boat that finishes scores its finishing place. Place is by c
 
 ### Result codes and adjustments
 
-- **Penalty or adjusted scores:** `PEN`, `RDG`, `DPI`, `FPA` and `SCP` can carry a *penalty place* or *penalty points*, which replace the calculated score. A penalty place also pushes the other boats down, so no two boats share it.
+- **Penalty or adjusted scores:** `PEN`, `RDG`, `DPI`, `FPA` and `SCP` can carry *penalty points*, which replace the calculated score.
+- **Redress and penalties awarded by the jury leave the other boats alone** (from December 2026). When the *Other boats unchanged* box is ticked on the Edit Result screen, which it is by default for a new adjustment, the boat scores its penalty points and is listed under its code (`RDG`, `PEN`...) in points order, next to the boats that have the same points. Every other boat keeps the place and points it earned on the water, so a boat that finished 10th and is given 3 points leaves nobody else moved: the boat that finished 11th is still 11th. Clear the penalty points (and set the code back to `FIN`) and the boat returns to where it finished.
+- **Older adjustments.** A result adjusted before this option existed is not ticked, and it scores as it always did: a penalty place pushes the other boats down so that no two boats share it, and in a timed class a boat given penalty points drops out of the finishing order and the boats behind it move up. Untick the box to score a new adjustment that way.
+- **Disqualifications and other non-finishers.** A boat that finished and is then scored `DSQ`, `OCS`, `DNF` and so on does leave the finishing order, so the boats behind it move up one place. In a class scored by place this happens when the code is changed; results already entered are not re-shuffled.
 - **Non-discardable:** `DNE` and `DGM` can never be discarded.
 - **Entrants:** only boats still entered in the class count towards "boats entered".
 
