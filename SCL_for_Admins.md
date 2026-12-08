@@ -23,15 +23,15 @@ An event has a **qualifying series** and, if the class uses them, a **final seri
 
 | Role | What they can do |
 |---|---|
-| **SCL Admin** | Everything on this page: boats, classes, teams, pairings, adjustments, finals, access. Can also score. |
-| **SCL Scorer** | Enter results in the Scorer app for the classes they have been given. Cannot open the admin screens. |
-| Site administrator | Everything, once given access to the event and its classes. |
+| **Scorer** | Everything on this page: boats, classes, teams, pairings, adjustments, finals, access. Can also score. |
+| **Recorder** | Enter results in the Scorer app for the classes they have been given. Cannot open the admin screens. |
+| Administrator | Everything, once given access to the event and its classes. Only an Administrator can create an event or give people access to it. |
 
-A person needs two things: to be in the right **group**, and to be **given access to the event and to each class** (Access screen). The person who creates an event or class, the event's chief scorer and the site administrator are given access automatically.
+These are the usual workbench groups; SCL has none of its own. A person needs two things: to be in the right **group**, and to be **given access to the event and to each class** (Access screen). The person who creates an event or class, the event's chief scorer and the site administrator are given access automatically.
 
 ## Set up an event
 
-1. **Create the event.** In the workbench choose *Create Event*, set the event type to **SCL**, and save. Open the event: you land on the SCL **Dashboard**.
+1. **Create the event** (an Administrator does this). In the workbench choose *Create Event*, set the event type to **SCL**, and save. Open the event: you land on the SCL **Dashboard**.
 2. **Boats.** Enter the boats supplied for the event: number (1 to 8, also the sail number), a colour name, the colour itself and an optional sponsor. These colours appear on the Scorer, the Display and the Board. A class that races six boats needs boats 1 to 6; a class that races eight needs 1 to 8.
 3. **Classes.** Create a class (for example *Open*). Choose six or eight boats per race, whether the class has finals, the **series format** (standard, or semi-final), how many wins are needed (2) and whether the class appears on the public Board. In the standard format you also choose how many finalists (4 is usual) and the leader's head start (1). In the semi-final format you choose how many teams go straight to the final (2), how many sail the semi-final (6) and how many of those go through (2); there is no head start. The format and these numbers are fixed once the qualifying series is completed. You can add a **view** for a division (Women, Youth, Masters or Mixed): it ranks only the teams marked with that division in the team register.
 4. **Teams.** The **Team register** holds every team and is reused from event to event: a short code (such as RSYS), name, club, divisions, contact details and a logo. You can import and export teams as CSV. Add teams to a class from the class's **Teams** page. Each team can have a **roster** (first name, family name and role) for the event: the Board shows these names to the public; contact details are never shown.
@@ -163,4 +163,4 @@ Both show only events that are **Published** and classes with the public board s
 
 ## Giving people access
 
-On the **Access** screen you can see who has access to each class. Use the existing access screen (button on that page) to add or remove people. Put scorers in the *SCL Scorer* group and event administrators in *SCL Admin*.
+On the **Access** screen you can see who has access to each class. An Administrator uses the existing access screen (button on that page) to add or remove people. People who run the event belong in the *Scorer* group and people who only enter results in the *Recorder* group.
