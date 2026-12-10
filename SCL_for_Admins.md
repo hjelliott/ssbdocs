@@ -102,7 +102,7 @@ Race officials score in the Scorer app. From the workbench you can:
 - **Open Scorer** (Dashboard or Races page) to sign in to the Scorer app without typing a password.
 - Look at any race: who was entered, in what order, and the history of changes.
 - **Abandon** a race, **restore** it, **clear** its results, or create a **re-sail** of an abandoned race (the re-sail of race 12 is 12R, with the same pairing, counted in its place).
-- Give a team a **redress** (RDG: you set the points) or **penalty** (PEN: points added) with a comment. The scorer can do this too, from the Scorer app's menu; only you can make a redress count as a win in the final. An adjustment stays applied if the scorer saves the race again, and the standings update straight away.
+- Give a team a **redress** (RDG: you set the points) or **penalty** (PEN: points added) with a comment. This is done here, in the workbench (Dashboard, *Races*, then the **Adjustments** button beside the race, or open the race and use the *Adjustments* box), by a person in the Scorer group or an Administrator, and not by a Recorder or in the Scorer app. Enter whatever points the protest committee awarded. (For a boat that is simply to be given its average points, the Scorer app has the code **AVG**, which shows as RDG.) An adjustment stays applied if the scorer saves the race again, and the standings update straight away.
 - Watch the **Scoreboard** on the Classes screen, or open the full **Standings** (with a PDF).
 
 The Dashboard shows, for each class, how many races are complete, the last race saved and by whom, and warnings (a race partly scored, a tie that blocks the finals, too few teams for the boats).
