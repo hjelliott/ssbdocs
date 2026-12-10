@@ -48,7 +48,7 @@ Open `https://sailingscoreboard.com/scl/board/` for the list of published events
 - **Finals:** appears once the qualifying series is completed (in the semi-final format, once the finalists are known).
 - **Overall:** (semi-final format only) the overall ranking and the stage that decides each place; a place reads *to be decided* until that stage is over.
 
-Until the qualifying series is completed the standings are labelled **Provisional**: every race counts, so teams that have sailed more races have more points. Afterwards each team counts the same number of races, and the scores of the races left out are shown faded on the Board (the Display shows only the totals).
+Until the qualifying series is completed the standings are labelled **Provisional**: every race counts, so teams that have sailed more races have more points. So that the list is fair, the Board lists teams the same way the Display does: by races raced (most first), then by total points (fewest first), with each team's number of races shown, and no rank number until qualifying is completed. Afterwards each team counts the same number of races, and the scores of the races left out are shown faded on the Board (the Display shows only the totals).
 
 Every page has its own address, so you can send a link to a class, a tab or a team. The Board checks for new results every ten seconds while the page is open.
 
