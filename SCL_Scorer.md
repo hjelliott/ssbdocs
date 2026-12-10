@@ -39,14 +39,20 @@ Tap a race number to make it the current race. When you open the app the current
 ## Scoring a race
 
 1. Tap the boats **in the order they finish**. Each boat you tap is added to the race and its key is dimmed with a tick, so it cannot be tapped twice. Keys for boats that are not racing in this race are disabled.
-2. A boat that did not finish gets a **code**: **press and hold** its number (or right-click), or press **Code…** and then tap the number. Choose DNF, DNS, DSQ, OCS, RET or DNC. The boat takes the next place in the order, but a coded boat does not use up a finishing place.
+2. A boat that did not finish gets a **code**: **press and hold** its number (or right-click), or press **Code…** and then tap the number. Choose DNF, DNS, DSQ, OCS, RET, DNC or AVG. The boat takes the next place in the order, but a coded boat does not use up a finishing place. **AVG** is for a boat that is to be given the average of the races it has sailed so far (see *Average points and redress*, below).
 3. Made a mistake? **C** removes the last boat. Press and hold **C**, or use **Reset Race**, to clear the whole race.
 4. **DNF Remainder** gives a DNF to every boat that has no entry yet.
 5. **Save Race.** If some boats have no result the app asks: *DNF the rest*, *Save as partial*, or *Cancel*. After saving it moves to the next race that is not complete.
 
 Points are worked out by the system, not by the app: a finisher scores its place, and a boat with a code scores one more than the number of teams in the race.
 
-To **change a saved race**, tap its number, change the entries and press Save Race (the app asks you to confirm when you change a complete race). If an administrator has given a redress or penalty in that race, a banner says so and it stays applied.
+To **change a saved race**, tap its number, change the entries and press Save Race (the app asks you to confirm when you change a complete race). If a redress or penalty has been given in that race, a banner says so and it stays applied.
+
+## Average points and redress
+
+**AVG.** When the race officials decide that a team is to be given the average of its points so far (for example, a race it could not sail through no fault of its own), record that boat with the code **AVG** instead of a finishing place. The team scores the **average of its points in the earlier qualifying races**, rounded to one decimal place (halves round up), and AVG does not use up a place. If a team's earlier race is corrected later, the AVG follows it automatically. AVG is only for qualifying races, and the app refuses it for a team that has not sailed an earlier race.
+
+**Redress or a penalty.** To give a boat redress (you set the points it scores) or a penalty (points added to its score): save the race first, then open the menu, choose **Adjust a boat's points…**, tap the boat, choose *Redress* or *Penalty*, enter the points and the **reason**, and press **Apply**. The boat keeps the place it finished in, shown with RDG or PEN beside it, and the standings update straight away. To change it, open the same screen and apply again; to take it away, choose **Remove adjustment**. A boat has one adjustment per race. This needs a connection to the server, and the race must not have changes still waiting to be saved. A race in a completed stage can't be adjusted until an administrator reopens the stage. Giving a team a *win* in a final by redress is for an administrator only.
 
 ## The sync light
 
@@ -69,6 +75,7 @@ If someone else saved a race after you opened it, the app shows both versions si
 - **Reload from server:** replace what is on the tablet with the server's copy. It refuses while races are waiting to be sent unless you confirm again.
 - **Show team codes:** show each team's code under the boat numbers.
 - **Abandon this race / Restore this race:** abandoning keeps the results but does not score the race. This needs a connection.
+- **Adjust a boat's points…:** redress or a penalty for one boat of the current race (see *Average points and redress*). This needs a connection.
 - **Change class**, **Log out.** Races waiting to be sent stay on the tablet when you log out and are sent when you sign in again as the same person.
 
 ## Tips
