@@ -48,9 +48,14 @@ Points are worked out by the system, not by the app: a finisher scores its place
 
 To **change a saved race**, tap its number, change the entries and press Save Race (the app asks you to confirm when you change a complete race). If a redress or penalty has been given in that race, a banner says so and it stays applied.
 
-## Average points (AVG)
+## Average points (AVG and ATD)
 
-When the race officials decide that a team is to be given the average of its points so far (for example, a race it could not sail through no fault of its own), record that boat with the code **AVG** instead of a finishing place. The team scores the **average of its points in the earlier qualifying races**, counting each at the points it scored (including DNS, DNF and penalties, but leaving out races in which the team was itself given AVG or redress), rounded to one decimal place (halves round up). AVG does not use up a place. If a team's earlier race is corrected later, the AVG follows it automatically. On the Display, the Board and the results website the score is shown as **RDG** (redress given), because AVG is just one standard way of working out a redress; the Scorer app keeps showing AVG on the race you entered. AVG is only for qualifying races, and the app refuses it for a team that has not sailed an earlier race.
+When the race officials decide that a team is to be given the average of its points (for example, a race it could not sail through no fault of its own), record that boat with one of two codes instead of a finishing place. Neither uses up a place. Both are for qualifying races only. Each is rounded to one decimal place (halves round up), and each counts every other race at the points the team scored (including DNS, DNF and penalties) but **leaves out any race in which the team was itself given AVG, ATD or redress**.
+
+- **AVG** is the average of **all** the team's completed races in the series, including races sailed after this one. It **changes each time the team completes another race**, until the qualifying series is completed. If the team has not completed a race yet, the AVG scores like a DNC (the number of teams in the race plus one) until it has.
+- **ATD** (average to date) is the average of the team's completed races **before** this one. It does not change when later races are scored. The app refuses it for a team that has not sailed an earlier race.
+
+If an earlier race is corrected later, both follow it automatically. On the Display, the Board and the results website the score is shown as **RDG** (redress given), because AVG and ATD are just standard ways of working out a redress; the Scorer app keeps showing the code you entered. In the workbench, the race page (SCL Dashboard, *Races*, click the race) shows the current figure and which races it is made of.
 
 **Redress or a penalty awarded by the protest committee** (any points it decides, not necessarily an average) is not entered in the Scorer app. A Scorer, or an administrator, gives it in the workbench: SCL Dashboard, *Races*, then the **Adjustments** button beside the race. See [SCL for Administrators](SCL_for_Admins.html).
 
