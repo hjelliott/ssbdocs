@@ -87,7 +87,7 @@ Used for on site scorers
 - Check that all boats have finished for each class
 - For each completed class [print the PointScore](Print_Results.html)and post on Noticeboard. Note that special reports may be required for each regatta.
 - If there are Protests, wait for the Jury to complete each hearing and
-- [Enter Protest Scores](Entering_Results.html)
+- [Enter Protest Scores](Entering_Results.html) (penalties, redress and averages: [Editing a Race Result](Edit_Race_Result.html))
 - [Enter Protest Decisions](Protests.html)
 - Wait for End of Protest Time or when all Protests have been heard (which ever is the later) and [Run end of day processing](End_of_Day.html)
 

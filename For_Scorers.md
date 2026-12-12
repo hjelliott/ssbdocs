@@ -19,6 +19,7 @@ This page contains information for Scorers. A Scorer has the same rights and pri
 - [Add an Entrant to a Class](Add_Entry.html)
 - [Adding a new race](Create_Race.html)
 - [Entering Finish times, Finish Places and Penalty Scores](Entering_Results.html)
+- [Editing a Race Result: penalties, redress, averages](Edit_Race_Result.html)
 - [Print Results](Print_Results.html)
 - [Print Sign On/Off Sheet](Print_Sign_On-_Off_Sheet.html)
 

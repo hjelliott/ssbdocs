@@ -22,6 +22,7 @@ When a boat is given redress as an average (see [Result codes and adjustments](h
 
 - The **class and day** you choose select *which* marked results are refreshed (those in races on that day, in that class). Each average still counts all the boat's other races, whichever day they were on, so choose **All Days** to bring a whole series up to date.
 - A message at the top lists each figure that changed, for example *Class 7 race 4 (series): 2.7 to 3.1*. Results that were already up to date are left alone, as are boats with no other race to average.
+- How to mark a result as an average is explained in [Editing a Race Result](Edit_Race_Result.html#giving-a-boat-an-average).
 - If you change the code or type different points by hand, the result is no longer marked and this button leaves it alone.
 
 Do this after the day's races are scored, before you set the results final.
