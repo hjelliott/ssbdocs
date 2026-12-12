@@ -18,7 +18,7 @@ Every race's results carry a status, shown on the results website. New results a
 
 ## Update Series Averages
 
-When a boat is given redress as an average (see [Result codes and adjustments](handicaps-and-scoring.html#result-codes-and-adjustments)), the figure you save is fixed. A **Series average** goes out of date as more races are scored. Results saved from the *Series average* or *Average to date* button on the Edit Result screen are marked as averages, and this button recalculates them.
+When a boat is given redress as an average (see [Result codes and adjustments](handicaps-and-scoring.html#result-codes-and-adjustments)), the figure you save is fixed. A **Series average** (or a Series average without the last day) goes out of date as more races are scored. Results saved from the *Series average* or *Average to date* button on the Edit Result screen are marked as averages, and this button recalculates them.
 
 - The **class and day** you choose select *which* marked results are refreshed (those in races on that day, in that class). Each average still counts all the boat's other races, whichever day they were on, so choose **All Days** to bring a whole series up to date.
 - A message at the top lists each figure that changed, for example *Class 7 race 4 (series): 2.7 to 3.1*. Results that were already up to date are left alone, as are boats with no other race to average.
