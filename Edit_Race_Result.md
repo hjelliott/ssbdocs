@@ -69,7 +69,7 @@ The **Average points (for redress)** box works both out for you, from the boat's
 
 Next to each button the screen lists the races and points it is made from. In the picture above the boat scored 3, 4, 2, 3, 1 and 2 in its other races (R1, R3, R4, R5, R6 and R7), and the edit is for race 2. Average to date uses only R1, so it is 3. The Series average uses all six races: 15 ÷ 6 = 2.5.
 
-Both averages count the other races at the points the boat actually scored, including codes such as DNS or DNF and penalties. They **leave out any race in which the boat was itself given redress** (`RDG`) and any race with no points yet.
+Both averages count the other races at the points the boat actually scored, including codes such as DNS or DNF and penalties. They **leave out any race in which the boat was itself given an average** (a result marked as an average, see below) and any race with no points yet. Redress (`RDG`) and penalty scores in other races **do count**, at the points they gave. (A redress you typed in yourself, rather than with these buttons, is not marked as an average, so it counts like any other redress.)
 
 To use one:
 
