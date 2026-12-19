@@ -81,6 +81,7 @@ Adding from the parent makes a copy of each entry, linked to the original. The c
 Things to know when loading:
 
 - **Loading replaces.** Any results already in the subclass race are deleted and replaced. Loading the same race twice does no harm.
+- **Race information comes too.** The parent race's Course, Wind, Tide/Current, Race Officer and Notes (see [Create Race](Create_Race.html)) are copied into the subclass race. Anything typed there before is replaced, blank fields included.
 - **Nothing to load.** If the parent race has no results for the subclass's boats, the subclass race is left as it was.
 - **Finish codes come across.** A boat that did not finish (DNF, DNS and so on) scores the subclass's default points for that code, based on the number of entries in the *subclass*.
 - **Ties in a scratch subclass.** If two boats have the same elapsed time, they are given consecutive places, in no particular order. Check these and adjust by hand if the order matters.

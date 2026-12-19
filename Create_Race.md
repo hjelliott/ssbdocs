@@ -80,8 +80,46 @@ The system will add default values for most fields. Enter the correct values for
 <p><br />
 </p></td>
 </tr>
+<tr class="even">
+<td>Course</td>
+<td>Text</td>
+<td>The course sailed, for example "1" or "Windward-leeward x3". Optional.</td>
+<td>Blank</td>
+</tr>
+<tr class="odd">
+<td>Wind</td>
+<td>Text</td>
+<td>Wind direction and strength together, for example "12kt NE". Optional.</td>
+<td>Blank</td>
+</tr>
+<tr class="even">
+<td>Tide/Current</td>
+<td>Text</td>
+<td>Tide or current, for example "1kt flood". Optional.</td>
+<td>Blank</td>
+</tr>
+<tr class="odd">
+<td>Race Officer</td>
+<td>Text</td>
+<td>Name of the race officer. Optional.</td>
+<td>Blank</td>
+</tr>
+<tr class="even">
+<td>Notes</td>
+<td>Text</td>
+<td>Anything else about the race. Optional.</td>
+<td>Blank</td>
+</tr>
 </tbody>
 </table>
+
+## Race information on the results
+
+Course, Wind, Tide/Current, Race Officer and Notes are all optional. The ones you fill in are shown under the race results, on one line separated by bars, for example:
+
+`Course: 1 | Wind: 12kt NE | RO: John Smith`
+
+Fields left blank are not shown, and if all are blank nothing is shown. They belong to this race only (each class has its own race, so a second class racing on the same course needs its own entry). What you type is shown exactly as typed, whatever language the results page is in. A [subclass](Sub_Classes.html) copies them from its parent race when you use **Load Parent Results**.
 
 -----
 

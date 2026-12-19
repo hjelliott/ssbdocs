@@ -152,6 +152,11 @@ Data returned:
 | LastFinish | Time of last finisher as hh:mm:ss if available otherwise null | 12:44:22 |
 | Notification | Notification status. 0=Provisional, 1=Final | 1 |
 | Status | Race publication status. 0=Pending, 1=Published, 2=Archived | 1 |
+| Course | Course sailed (free text), or null if not entered | 1 |
+| Wind | Wind (free text), or null | 12kt NE |
+| TideCurrent | Tide or current (free text), or null | 1kt flood |
+| RaceOfficer | Race officer (free text), or null | John Smith |
+| Notes | Other notes about the race (free text), or null | Postponed 30 minutes |
 
 ### RACERESULTS
 
