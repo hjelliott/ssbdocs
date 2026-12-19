@@ -93,6 +93,10 @@ Race,Boat1,Boat2,Boat3,Boat4,Boat5,Boat6
 
 Qualifying races are numbered 1, 2, 3 ...; final races F1, F2 ... The upload is in two steps: the system **checks** the file and shows every problem with its line number (nothing is saved if there is any), then shows the **balance report** (races per team, how often each team sails each boat, who meets whom, back-to-back races) so you can judge the draw. Only then do you apply it. Races that already have results are left alone unless you tick both confirmation boxes.
 
+**Typing the list in by hand.** If you do not have a file, use **Enter a pairing list by hand** on the Pairings page. It is a table with a row for each race and a column for each boat (the boat colours are in the headings). Choose whether the list is for qualifying, the semi-final or the finals, type the team code on each boat (a drop-down of the class's codes helps; capitals or lower case both work), and leave a boat empty if it is not used. Rows with no team are ignored, and **Add 10 more rows** gives you more. The race number is filled in for you and you can change it (the S or F of a semi-final or final race is added for you). **Check the list** then takes you to the same check, balance report and **Apply** step as an upload, so nothing is saved until you apply it. If the check finds problems, they are listed by race; use your browser's Back button to correct them, because it keeps what you typed.
+
+The races on the Pairings page are in fold-away sections for **Qualifying**, **Semi-final** and **Finals**. They start closed, so the page is short: click a heading to open the list. The page remembers which ones you opened until you close the browser tab.
+
 You can also swap two boats in a race, replace a team on a boat, and export the list again. Changing the pairing of a race that already has results clears those results, and the system asks you to confirm first.
 
 ## During racing
