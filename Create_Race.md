@@ -10,9 +10,10 @@ To add a new race for a class, click the ![Add.png](images/add.png) icon. If the
 
 ![Add-new-race.png](images/add-new-race.png)
 
-The system wil then take you to the edita race page. A new race 10 will be created.
+The system will then take you to the Edit Race page. A new race 10 will be created.
 
 ![Edit-new-race.png](images/edit-new-race.png)
+*The Edit Race page. The last five fields, Course, Wind, Tide/Current, Race Officer and Notes, are optional and are shown under the race results when you fill them in (see [Race information on the results](#race-information-on-the-results)).*
 
 ## Race Properties
 
