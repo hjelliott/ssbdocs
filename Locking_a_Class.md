@@ -26,6 +26,9 @@ The lock is mainly a reminder to the scorer that the results are finished, and a
    - boats with no result in a published race;
    - races still in *Planning* that already have results.
    These are warnings only. You can still lock.
+
+   ![Lock page](images/lock-class.png)
+
 3. Give a **reason**. The first time a class is locked, the box already says **Series completed**.
 4. Press **Lock**. The padlock on the Class Dashboard closes, and the class's edit, delete, status and add-race buttons are no longer offered.
 
@@ -41,6 +44,8 @@ For example, when a late redress hearing changes a result:
 
 1. Click the closed padlock next to the class.
 2. Say **why** you are unlocking it, for example *Redress for 123 in race 4 after a hearing*. A reason is required.
+   ![Unlock page, with the history of the class's locks](images/unlock-class.png)
+
 3. Press **Unlock**, make the change, then lock the class again. The reason box is empty when you lock it again, so you can say what changed, for example *Redress applied*.
 
 ## What a lock stops
