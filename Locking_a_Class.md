@@ -30,7 +30,7 @@ The lock is mainly a reminder to the scorer that the results are finished, and a
    ![Lock page](images/lock-class.png)
 
 3. Give a **reason**. The first time a class is locked, the box already says **Series completed**.
-4. Press **Lock**. The padlock on the Class Dashboard closes, and the class's edit, delete, status and add-race buttons are no longer offered.
+4. Press **Lock**. The padlock on the Class Dashboard closes, the class's edit, delete and status buttons are greyed out, and its add-race button is gone.
 
 ## Subclasses
 
