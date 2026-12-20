@@ -92,3 +92,5 @@ Used for on site scorers
 - Wait for End of Protest Time or when all Protests have been heard (which ever is the later) and [Run end of day processing](End_of_Day.html)
 
 ## End of Regatta
+
+- When the results of a class are final, [lock the class](Locking_a_Class.html) so they can't be changed by mistake

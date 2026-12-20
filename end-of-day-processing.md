@@ -27,4 +27,8 @@ When a boat is given redress as an average (see [Result codes and adjustments](h
 
 Do this after the day's races are scored, before you set the results final.
 
+## Locked classes
+
+The buttons leave [locked classes](Locking_a_Class.html) alone, even with *All Classes*: they carry on for the other classes, and a message lists the locked classes they skipped.
+
 See also the [Scorer checklists](Scorer_Checklists.html) for where End of Day fits in the day.

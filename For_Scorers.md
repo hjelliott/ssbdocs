@@ -22,6 +22,7 @@ This page contains information for Scorers. A Scorer has the same rights and pri
 - [Editing a Race Result: penalties, redress, averages](Edit_Race_Result.html)
 - [Print Results](Print_Results.html)
 - [Print Sign On/Off Sheet](Print_Sign_On-_Off_Sheet.html)
+- [Locking a class when its results are final](Locking_a_Class.html)
 
 ## Checklists
 
